@@ -169,13 +169,13 @@ https://drive.google.com/file/d/1XOXV0vKw067CxFd3WTMjG6Pdc7S0KRTN/view?usp=shari
 
 | № | Параметри | Результат | Час, с | Успіх? |
 |---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
+| 1 | SPEED = 30 TURN_SPEED = 20 FRONT_STOP = 10 NUDGE_TIME = 1.4  ENTER_TIME = 1   | Виконав задачу, але можна краще | 112с | + |
+| 2 | SPEED = 40 TURN_SPEED = 30 FRONT_STOP = 5 NUDGE_TIME = 1.4  ENTER_TIME = 1 | Змінив швидкість та відстань, але забув змінити час | 43с | - |
+| 3 | SPEED = 40 TURN_SPEED = 30 FRONT_STOP = 5 NUDGE_TIME = 0.8  ENTER_TIME = 1 | Час повертання після кінця стіни занадто малий | 76с | - |
+| 4 | SPEED = 40 TURN_SPEED = 40 FRONT_STOP = 5 NUDGE_TIME = 1  ENTER_TIME = 0.8 | Добре, але параметри можно довести до ідеалу | 100с | + |
+| 5 | SPEED = 40 TURN_SPEED = 50 FRONT_STOP = 5 NUDGE_TIME = 0.9  ENTER_TIME = 0.6 | Ідеально | 96с | + |
 
-**Частка успіху:** __ із __
+**Частка успіху:** 3 із 5
 
 ---
 
